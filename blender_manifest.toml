@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "Distribute"
+version = "1.2.0"
+name = "Distribute"
+tagline = "Distribute selected objects evenly on X, Y, Z or a diagonal"
+maintainer = "Blender Bob/Robert Rioux"
+type = "add-on"
+website = "https://github.com/riouxr/Distribute"
+tags = ["Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2025 Robert Rioux"]
